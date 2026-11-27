@@ -1,0 +1,49 @@
+:root {
+    --primary: #0059FF;
+    --secondary: #F6EA22;
+    --danger: #EB3A3A;
+}
+
+/* Navbar */
+.main-header.navbar {
+    background: var(--primary) !important;
+}
+
+/* Brand */
+.brand-link {
+    background: var(--primary) !important;
+    color: #fff !important;
+    font-weight: 700;
+}
+
+/* Sidebar active */
+.nav-sidebar .nav-item .nav-link.active {
+    background: var(--primary) !important;
+    color: #fff !important;
+    border-radius: 8px;
+}
+
+/* Buttons */
+.btn-primary {
+    background: var(--primary) !important;
+    border-color: var(--primary) !important;
+}
+
+/* Cards */
+.card {
+    border-radius: 14px;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.08);
+    border: none;
+}
+
+/* Headings */
+.content-header h1 {
+    font-weight: 700;
+    color: #1e1e1e;
+}
+
+/* Sidebar hover */
+.nav-sidebar .nav-link:hover {
+    background: rgba(0, 89, 255, 0.08);
+    border-radius: 8px;
+}
